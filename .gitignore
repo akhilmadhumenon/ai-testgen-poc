@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+.env/
+
+# SQLite DB
+traceability.db
+
+# Streamlit cache
+.streamlit/
+
+# MacOS
+.DS_Store
