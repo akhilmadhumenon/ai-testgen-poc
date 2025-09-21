@@ -1,0 +1,5 @@
+REQ-1: The system shall enforce login with username, password, and OTP-based two-factor authentication.
+REQ-2: The system shall encrypt patient identifiers (MRN) both at rest and in transit.
+REQ-3: The system shall log all access attempts to patient records with timestamp and user ID.
+REQ-4: The system shall allow only users with role "Clinician" to retrieve patient medical history.
+REQ-5: The system shall automatically log out users after 10 minutes of inactivity.
